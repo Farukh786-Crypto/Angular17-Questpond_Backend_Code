@@ -1,0 +1,113 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\Development(imp)\\CURRENT\\Questpond video\\Angular\\Questpond My code\\Angular17Questpond\\webapi\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{E80F511F-3A21-4CFC-BC1E-95AD19B67FF1}|webapi\\webapi.csproj|d:\\development(imp)\\current\\questpond video\\angular\\questpond my code\\angular17questpond\\webapi\\webapi\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E80F511F-3A21-4CFC-BC1E-95AD19B67FF1}|webapi\\webapi.csproj|solutionrelative:webapi\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E80F511F-3A21-4CFC-BC1E-95AD19B67FF1}|webapi\\webapi.csproj|d:\\development(imp)\\current\\questpond video\\angular\\questpond my code\\angular17questpond\\webapi\\webapi\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E80F511F-3A21-4CFC-BC1E-95AD19B67FF1}|webapi\\webapi.csproj|solutionrelative:webapi\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E80F511F-3A21-4CFC-BC1E-95AD19B67FF1}|webapi\\webapi.csproj|d:\\development(imp)\\current\\questpond video\\angular\\questpond my code\\angular17questpond\\webapi\\webapi\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{E80F511F-3A21-4CFC-BC1E-95AD19B67FF1}|webapi\\webapi.csproj|solutionrelative:webapi\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E80F511F-3A21-4CFC-BC1E-95AD19B67FF1}|webapi\\webapi.csproj|d:\\development(imp)\\current\\questpond video\\angular\\questpond my code\\angular17questpond\\webapi\\webapi\\controllers\\productapicontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E80F511F-3A21-4CFC-BC1E-95AD19B67FF1}|webapi\\webapi.csproj|solutionrelative:webapi\\controllers\\productapicontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E80F511F-3A21-4CFC-BC1E-95AD19B67FF1}|webapi\\webapi.csproj|d:\\development(imp)\\current\\questpond video\\angular\\questpond my code\\angular17questpond\\webapi\\webapi\\security\\serviceextensions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E80F511F-3A21-4CFC-BC1E-95AD19B67FF1}|webapi\\webapi.csproj|solutionrelative:webapi\\security\\serviceextensions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 7,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:129:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "ServiceExtensions.cs",
+              "DocumentMoniker": "D:\\Development(imp)\\CURRENT\\Questpond video\\Angular\\Questpond My code\\Angular17Questpond\\webapi\\webapi\\Security\\ServiceExtensions.cs",
+              "RelativeDocumentMoniker": "webapi\\Security\\ServiceExtensions.cs",
+              "ToolTip": "D:\\Development(imp)\\CURRENT\\Questpond video\\Angular\\Questpond My code\\Angular17Questpond\\webapi\\webapi\\Security\\ServiceExtensions.cs",
+              "RelativeToolTip": "webapi\\Security\\ServiceExtensions.cs",
+              "ViewState": "AQIAAA0AAAAAAAAAAAAgwB0AAAAaAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-23T11:43:04.07Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\Development(imp)\\CURRENT\\Questpond video\\Angular\\Questpond My code\\Angular17Questpond\\webapi\\webapi\\Program.cs",
+              "RelativeDocumentMoniker": "webapi\\Program.cs",
+              "ToolTip": "D:\\Development(imp)\\CURRENT\\Questpond video\\Angular\\Questpond My code\\Angular17Questpond\\webapi\\webapi\\Program.cs",
+              "RelativeToolTip": "webapi\\Program.cs",
+              "ViewState": "AgIAAAQAAAAAAAAAAAAnwA8AAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-23T11:43:04.147Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "ProductAPIController.cs",
+              "DocumentMoniker": "D:\\Development(imp)\\CURRENT\\Questpond video\\Angular\\Questpond My code\\Angular17Questpond\\webapi\\webapi\\Controllers\\ProductAPIController.cs",
+              "RelativeDocumentMoniker": "webapi\\Controllers\\ProductAPIController.cs",
+              "ToolTip": "D:\\Development(imp)\\CURRENT\\Questpond video\\Angular\\Questpond My code\\Angular17Questpond\\webapi\\webapi\\Controllers\\ProductAPIController.cs",
+              "RelativeToolTip": "webapi\\Controllers\\ProductAPIController.cs",
+              "ViewState": "AQIAAAsAAAAAAAAAAAAQwBsAAAASAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-23T11:43:04.152Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "D:\\Development(imp)\\CURRENT\\Questpond video\\Angular\\Questpond My code\\Angular17Questpond\\webapi\\webapi\\appsettings.json",
+              "RelativeDocumentMoniker": "webapi\\appsettings.json",
+              "ToolTip": "D:\\Development(imp)\\CURRENT\\Questpond video\\Angular\\Questpond My code\\Angular17Questpond\\webapi\\webapi\\appsettings.json",
+              "RelativeToolTip": "webapi\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-10-23T11:43:04.154Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "AuthController.cs",
+              "DocumentMoniker": "D:\\Development(imp)\\CURRENT\\Questpond video\\Angular\\Questpond My code\\Angular17Questpond\\webapi\\webapi\\Controllers\\AuthController.cs",
+              "RelativeDocumentMoniker": "webapi\\Controllers\\AuthController.cs",
+              "ToolTip": "D:\\Development(imp)\\CURRENT\\Questpond video\\Angular\\Questpond My code\\Angular17Questpond\\webapi\\webapi\\Controllers\\AuthController.cs",
+              "RelativeToolTip": "webapi\\Controllers\\AuthController.cs",
+              "ViewState": "AgIAABQAAAAAAAAAAAAMwB0AAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-23T11:43:04.157Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "Version": 1,
+  "ProjectMap": {
+    "e80f511f-3a21-4cfc-bc1e-95ad19b67ff1": {
+      "ProjectGuid": "e80f511f-3a21-4cfc-bc1e-95ad19b67ff1",
+      "DisplayName": "webapi",
+      "ColorIndex": 0
+    }
+  },
+  "NextColorIndex": 1
+}
